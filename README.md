@@ -1,86 +1,63 @@
 
 # Nadia Escobar
 
-### Frontend Developer Junior | React  TypeScript  JavaScript
+**Frontend Developer Junior · React · TypeScript · JavaScript**
 
-Desarrolladora frontend enfocada en React y TypeScript, con formación práctica en desarrollo web y diseño UX/UI.
+Diseño y desarrollo interfaces web con foco en usabilidad, estructura y responsive design.
 
-Trabajo en el diseño e implementación de interfaces responsive, desarrollo de componentes reutilizables y publicación de sitios web.
-
-Actualmente desarrollo proyectos propios a través de **HeyTrama**, donde participo en todas las etapas: desde el relevamiento de necesidades y el diseño de interfaces hasta el desarrollo y despliegue.
+Trabajo en proyectos propios a través de **HeyTrama**, donde participo en el proceso completo: desde la definición de la interfaz hasta el desarrollo y la publicación.
 
 ---
 
-## Tecnologías
+### Sobre mí
 
-**Frontend**
+Soy desarrolladora frontend con formación práctica en desarrollo web y diseño UX/UI.
 
-- JavaScript
-- TypeScript
-- React
-- React Router
-- HTML5
-- CSS3
-- Tailwind CSS
+Me interesa construir productos digitales claros, funcionales y bien estructurados. Trabajo principalmente con React, TypeScript y JavaScript, combinando desarrollo frontend y criterio de diseño.
 
-**Herramientas**
+Actualmente estoy profundizando mis conocimientos y construyendo proyectos para seguir creciendo profesionalmente.
 
-- Git
-- GitHub
-- Vite
-- Vercel
+### Stack
 
-**Áreas de trabajo**
+| Área | Tecnologías |
+|---|---|
+| Frontend | React · JavaScript · TypeScript |
+| Estructura y estilos | HTML5 · CSS3 · Tailwind CSS |
+| Herramientas | Git · GitHub · Vite · Vercel |
+| Diseño | UX/UI · Responsive Design |
 
-- Desarrollo de interfaces responsive
-- Diseño UX/UI
-- Componentes reutilizables
-- Accesibilidad web
-- SEO técnico
+### Proyectos destacados
 
----
+**01 — Cuore Joyería y Relojería**
 
-## Proyectos destacados
+Sitio web para un comercio de joyería y relojería. Catálogo organizado por categorías, diseño responsive y consultas comerciales mediante WhatsApp.
 
-### Cuore — Joyería y Relojería
+[Ver sitio](https://www.cuorejoyeriayrelojeria.com/)
 
-Sitio web desarrollado para un comercio de joyería y relojería.
+**Stack:** React · TypeScript · React Router · Tailwind CSS · Vite
 
-- Navegación por categorías y secciones específicas.
-- Componentes reutilizables.
-- Diseño responsive adaptado a la identidad del negocio.
-- Integración de WhatsApp para consultas comerciales.
-
-**Stack:** React 19 · TypeScript · React Router 7 · Tailwind CSS 4 · Vite
-
-[Ver sitio web](https://www.cuorejoyeriayrelojeria.com/)
-
-### HeyTrama — Sitio web del estudio
+**02 — HeyTrama**
 
 Sitio institucional de mi estudio independiente de diseño y desarrollo web.
 
-- Diseño e implementación de interfaces responsive.
-- Desarrollo frontend con React y TypeScript.
-- Componentes reutilizables.
-- Formularios de contacto.
-- Configuración y despliegue en Vercel.
+[Ver sitio](https://www.heytrama.com/)
 
-[Ver sitio web](https://www.heytrama.com/)
+**Stack:** React · TypeScript · JavaScript · Vite
 
 ---
 
-## Actualmente
+### Actualmente
 
-- Profundizando mis conocimientos en desarrollo frontend.
-- Mejorando la calidad, organización y mantenibilidad del código.
-- Construyendo proyectos web y ampliando mi experiencia práctica.
+- Desarrollando proyectos con React y TypeScript.
+- Profundizando en arquitectura frontend y buenas prácticas.
+- Construyendo mi camino profesional en desarrollo de software.
 
 ---
 
-## Contacto
+### Contacto
 
-- **LinkedIn:** [linkedin.com/in/nadiaescobbb](https://www.linkedin.com/in/nadiaescobbb/)
-- **Portfolio:** [heytrama.com](https://www.heytrama.com/)
-- **GitHub:** [github.com/nadiaescobbb](https://github.com/nadiaescobbb)
+[Portfolio](https://www.heytrama.com/) · [LinkedIn](https://www.linkedin.com/in/nadiaescobbb/) · [GitHub](https://github.com/nadiaescobbb)
 
-Argentina · Remoto
+---
+
+<sub>Resistencia, Argentina · Disponible para oportunidades remotas.</sub>
