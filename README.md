@@ -1,39 +1,86 @@
-# Hi, I'm Nadia 👋
 
-Frontend developer based in Argentina. Vengo del lado del diseño de producto — la ingeniería es donde ese criterio se ejecuta: React, TypeScript, arquitectura de componentes, design systems y performance frontend. Actualmente construyo proyectos de cliente a través de HeyTrama, expandiendo hacia full-stack y arquitectura backend.
+# Nadia Escobar
 
-## 🛠️ Tech Stack
+### Frontend Developer Junior | React  TypeScript  JavaScript
 
-| Frontend | React · Next.js · TypeScript · Tailwind CSS · JavaScript |
-|---|---|
-| Backend & Data | Supabase · PostgreSQL · RLS |
-| Architecture | TanStack Query · Zod · Design Tokens |
-| Design & UI/UX | Figma · Design Systems · a11y |
-| Tooling | Vite · Vitest · GitHub Actions · Vercel |
+Desarrolladora frontend enfocada en React y TypeScript, con formación práctica en desarrollo web y diseño UX/UI.
 
-## 🎯 Focus Areas
+Trabajo en el diseño e implementación de interfaces responsive, desarrollo de componentes reutilizables y publicación de sitios web.
 
-- **Frontend Architecture** — component structures modulares, type-safe y escalables.
-- **Full-Stack Integration** — queries type-safe, políticas RLS, flujos autenticados.
-- **Accessibility** — interfaces WCAG AA, navegación por teclado, HTML semántico.
-- **Performance** — Core Web Vitals, bundles livianos, APIs nativas del browser antes que dependencias externas.
+Actualmente desarrollo proyectos propios a través de **HeyTrama**, donde participo en todas las etapas: desde el relevamiento de necesidades y el diseño de interfaces hasta el desarrollo y despliegue.
 
-## 📌 Featured Projects
+---
 
-**FlowBoard** — Dashboard de operaciones de revenue construido para explorar arquitectura frontend: `Result<T,E>` en vez de excepciones, branded types validados con Zod, y un panel embebido para simular errores de API en vivo.
+## Tecnologías
 
-**Eventia** — Plataforma de gestión de eventos con control de concurrencia real: un trigger PL/pgSQL garantiza que dos personas no puedan tomar el mismo cupo al mismo tiempo, con RLS diferenciando roles admin/participant. React 18, TypeScript 5.7, Supabase.
+**Frontend**
 
-**HeyTrama** — Estudio de diseño y desarrollo frontend para negocios y profesionales, con disciplina de ingeniería estricta.
+- JavaScript
+- TypeScript
+- React
+- React Router
+- HTML5
+- CSS3
+- Tailwind CSS
 
-## 💼 Client Work
+**Herramientas**
 
-**Cuore Joyería** — Landing de conversión para un taller de joyería y relojería artesanal: sin carrito ni checkout, deriva cada consulta a WhatsApp con el contexto de la categoría precargado. Animaciones nativas con `IntersectionObserver`, sin dependencias de animación.
+- Git
+- GitHub
+- Vite
+- Vercel
 
-## 📚 Currently Learning
+**Áreas de trabajo**
 
-Profundizando full-stack: diseño relacional en PostgreSQL, patrones server-side y arquitectura web moderna escalable.
+- Desarrollo de interfaces responsive
+- Diseño UX/UI
+- Componentes reutilizables
+- Accesibilidad web
+- SEO técnico
 
-## 📬 Connect
+---
 
-[LinkedIn](#) · [Portfolio](#) · [Email](#)
+## Proyectos destacados
+
+### Cuore — Joyería y Relojería
+
+Sitio web desarrollado para un comercio de joyería y relojería.
+
+- Navegación por categorías y secciones específicas.
+- Componentes reutilizables.
+- Diseño responsive adaptado a la identidad del negocio.
+- Integración de WhatsApp para consultas comerciales.
+
+**Stack:** React 19 · TypeScript · React Router 7 · Tailwind CSS 4 · Vite
+
+[Ver sitio web](https://www.cuorejoyeriayrelojeria.com/)
+
+### HeyTrama — Sitio web del estudio
+
+Sitio institucional de mi estudio independiente de diseño y desarrollo web.
+
+- Diseño e implementación de interfaces responsive.
+- Desarrollo frontend con React y TypeScript.
+- Componentes reutilizables.
+- Formularios de contacto.
+- Configuración y despliegue en Vercel.
+
+[Ver sitio web](https://www.heytrama.com/)
+
+---
+
+## Actualmente
+
+- Profundizando mis conocimientos en desarrollo frontend.
+- Mejorando la calidad, organización y mantenibilidad del código.
+- Construyendo proyectos web y ampliando mi experiencia práctica.
+
+---
+
+## Contacto
+
+- **LinkedIn:** [linkedin.com/in/nadiaescobbb](https://www.linkedin.com/in/nadiaescobbb/)
+- **Portfolio:** [heytrama.com](https://www.heytrama.com/)
+- **GitHub:** [github.com/nadiaescobbb](https://github.com/nadiaescobbb)
+
+Argentina · Remoto
